@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+
+  app:
+
+    image: 922364433109.dkr.ecr.ap-south-1.amazonaws.com/aws-devops-cicd-repo:latest
+
+    container_name: app
+
+    restart: always
+
+    ports:
+      - "3000:3000"
