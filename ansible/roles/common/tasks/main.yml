@@ -1,0 +1,13 @@
+---
+- name: Update apt packages
+  apt:
+    update_cache: yes
+
+- name: Install common packages
+  apt:
+    name:
+      - git
+      - curl
+      - unzip
+      - vim
+    state: present

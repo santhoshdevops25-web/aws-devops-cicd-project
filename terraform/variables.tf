@@ -33,3 +33,15 @@ variable "availability_zone" {
   type        = string
   default     = "ap-south-1a"
 }
+
+variable "instance_type" {
+  default = "t3.micro"
+}
+
+variable "jenkins_instance_name" {
+  default = "jenkins-server"
+}
+
+variable "app_instance_name" {
+  default = "application-server"
+}

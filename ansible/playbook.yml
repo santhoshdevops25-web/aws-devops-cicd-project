@@ -1,0 +1,17 @@
+---
+- name: Configure Jenkins Server
+  hosts: jenkins
+  become: yes
+
+  roles:
+    - common
+    - docker
+    - jenkins
+
+- name: Configure Application Server
+  hosts: app
+  become: yes
+
+  roles:
+    - common
+    - docker

@@ -1,0 +1,9 @@
+[jenkins]
+3.111.17.167
+
+[app]
+3.110.86.127
+
+[all:vars]
+ansible_user=ubuntu
+ansible_ssh_private_key_file=../terraform/aws-devops-cicd.pem
