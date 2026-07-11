@@ -1,0 +1,17 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Variables
+*.tfvars
+
+# Linux
+*.log
+
+# VS Code
+.vscode/
+
+# Environment
+.env
