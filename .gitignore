@@ -2,6 +2,7 @@
 *.tfstate
 *.tfstate.*
 .terraform/
+*.tfvarso
 .terraform.lock.hcl
 
 # Variables
